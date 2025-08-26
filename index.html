@@ -7,12 +7,28 @@
     <title>Bowman com Phaser 3</title>
     <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.min.js"></script>
     <style>
+        /* CSS para garantir que a página ocupe todo o ecrã */
+        html,
         body {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
             margin: 0;
+            padding: 0;
+            overflow: hidden;
+            /* Esconde as barras de rolagem */
+            height: 100%;
+            width: 100%;
+            background-color: #000;
+            /* Fundo preto para as "barras pretas" */
+        }
+
+        /* Garante que o container do jogo também ocupe todo o espaço */
+        #game-container {
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Estilo para o input de texto não ficar desalinhado em ecrãs pequenos */
+        input {
+            box-sizing: border-box;
         }
     </style>
 </head>
